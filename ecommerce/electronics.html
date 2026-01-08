@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eaeded;
+            margin: 0;
+        }
+        header {
+            background-color: #131921;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            margin-right: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #febd69;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 30px;
+        }
+        .card {
+            background-color: white;
+            width: 23%;
+            margin-bottom: 25px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 0 10px #aaa;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            transition: transform 0.4s;
+        }
+        .card:hover img {
+            transform: scale(1.05);
+        }
+        button {
+            background-color: #ffd814;
+            border: none;
+            padding: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        button:hover {
+            background-color: #f7ca00;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="mens.html">Men</a>
+            <a href="electronics.html">Electronics</a>
+        </nav>
+    </header>
+
+    <h2>Electronics Store</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="smartphone.jpg">
+            <h3>Smartphone</h3>
+            <p>Rs.60,000</p>
+            <button>Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="laptop2.jpg">
+            <h3>Laptop</h3>
+            <p>Rs.50,000</p>
+            <button>Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="earbuds.jpg">
+            <h3>Wireless Earbuds</h3>
+            <p>Rs.2,499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="tablet.jpg">
+            <h3>Tablet</h3>
+            <p>Rs.29,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+        <img src="smartwatch.jpg">
+        <h3>Smart Watch</h3>
+        <p>₹3,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="speaker.jpg"">
+        <h3>Bluetooth Speaker</h3>
+        <p>₹1,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="powerbank.jpg">
+        <h3>Power Bank</h3>
+        <p>₹1,299</p>
+        <button>Add to Cart</button>
+    </div>
+
+    </div>
+</body>
+</html>

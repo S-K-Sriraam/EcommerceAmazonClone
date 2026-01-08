@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #EAEDED;
+        }
+
+        header {
+            background-color: #131921;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #FEBD69;
+        }
+
+        .banner {
+            background-color: #FEDB69;
+            padding: 40px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 30%;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 10px #aaa;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translate(-8px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            transition: transform 0.4s;
+        }
+
+        .card:hover img {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #131921;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="mens.html">Men</a>
+            <a href="electronics.html">Electonics</a>
+        </nav>
+    </header>
+
+    <div class="banner">
+        Welcome to Amazon
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <img src="shirt.jpg">
+            <h3>Men's Fashion</h3>
+            <p>Latest styles at best prices</p>
+            <a href="mens.html">Shop Now</a>
+        </div>
+
+        <div class="card">
+            <img src="phone.jpg">
+            <h3>Electronics</h3>
+            <p>Top gadegts & accessories</p>
+            <a href="electronics.html">Explore</a>
+        </div>
+
+        <div class="card">
+            <img src="laptop.jpg">
+            <h3>Best Deals</h3>
+            <p>Limited time offers</p>
+            <a href="#">View Deals</a>
+        </div>
+    </div>
+
+    <footer>
+         © 2026 Amazon
+    </footer>
+</body>
+</html>
